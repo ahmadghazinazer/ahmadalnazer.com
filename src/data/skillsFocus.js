@@ -20,8 +20,8 @@ export const skillFocusGroups = [
     {
         title: 'AI Systems & Inference',
         icon: 'inference',
-        description: 'vLLM and LiteLLM serving, private GPU clusters, air-gapped execution, and optimized inference across AWS and Oracle OCI.',
-        skills: ['vLLM', 'LiteLLM', 'CUDA', 'Bare-Metal GPU Setup', 'Air-Gapped Deployments', 'ONNX', 'Quantization (INT8 / FP16)', 'Edge Deployment', 'NVIDIA Jetson'],
+        description: 'vLLM and LiteLLM serving, private GPU clusters, token and cost optimization, and optimized inference across AWS and Oracle OCI.',
+        skills: ['vLLM', 'LiteLLM', 'CUDA', 'Bare-Metal GPU Setup', 'Private LLM Hosting', 'Token & Cost Optimization', 'ONNX', 'Quantization (INT8 / FP16)', 'Edge Deployment', 'NVIDIA Jetson'],
         link: '#experience-bank-al-etihad',
         linkLabel: 'See private & cloud LLM infrastructure',
     },

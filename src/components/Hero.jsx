@@ -2,11 +2,11 @@ import { ArrowDown, ArrowUpRight, Download, Github, Linkedin } from 'lucide-reac
 import { personalInfo } from '../data/knowledgeBase';
 
 const impactMetrics = [
-    { value: '89%', label: 'Retrieval accuracy', note: 'RAGAS & LLM-as-a-Judge', href: '#experience-bank-al-etihad' },
-    { value: '50,000', label: 'Pages in one document', note: 'Etihadi Assist', href: '#project-etihadi-assist' },
-    { value: '1 + 9', label: 'Orchestrator & subagents', note: 'Etihadi AI Agentic', href: '#project-etihadi-ai-agentic' },
+    { value: '180+', label: 'Employees using the platform', note: 'Etihadi Intelligence Platform', href: '#experience-bank-al-etihad' },
+    { value: '$400+', label: 'Saved per hour in LLM costs', note: 'Token optimization & self-hosted inference', href: '#experience-bank-al-etihad' },
+    { value: '40+', label: 'Fraud cases & critical vulnerabilities', note: 'Etihadi Sentinel & Codex', href: '#project-etihadi-sentinel' },
+    { value: '89%', label: 'Retrieval accuracy', note: 'RAGAS & LLM-as-a-Judge', href: '#project-etihadi-ai-agentic' },
     { value: '4,000+', label: 'TEDxAmman attendees', note: 'Roman Theatre, 2025', href: '#leadership' },
-    { value: '6', label: 'Certifications', note: 'AWS · Google Cloud · ISACA', href: '#awards' },
 ];
 
 export default function Hero() {

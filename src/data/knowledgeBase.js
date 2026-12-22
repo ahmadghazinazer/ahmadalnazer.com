@@ -33,7 +33,7 @@ export const personalInfo = {
     "focusSummary": "I build AI systems with large language models, multi-agent orchestration, and deep learning, connecting data pipelines and model evaluation with production software and GPU inference.",
     "summary": "Senior Machine Learning Engineer specializing in large language models, agentic AI, and deep learning. Experience spans RAG evaluation, multimodal AI, data pipelines, and production GPU inference. Co-founder and Managing Director of TEDxAmman, the largest TEDx conference in MENA. Invited to TED conferences across four countries.",
     "phone": "+962 7 9693 9305",
-    "cvUrl": "/Ahmad_Al-Nazer_CV.pdf?v=669027df7a8a",
+    "cvUrl": "/Ahmad_Al-Nazer_CV.pdf?v=009b13fc71f1",
     "cvFilename": "Ahmad_Al-Nazer_CV.pdf",
     "languages": [
         {
@@ -50,7 +50,7 @@ export const personalInfo = {
 export const aboutData = {
     "bio": [
         "I’m a Senior Machine Learning Engineer specializing in large language models, multi-agent systems, and deep learning. My work spans retrieval-augmented generation (RAG), multimodal models, graph neural networks, and evaluation, connecting machine learning with production software.",
-        "My engineering work spans Python/FastAPI backends, vector databases, and data pipelines, alongside GPU inference with vLLM. I deploy across AWS, Oracle OCI, and air-gapped environments, with attention to evaluation, access controls, and recovery.",
+        "My engineering work spans Python/FastAPI backends, vector databases, and data pipelines, alongside GPU inference with vLLM. I deploy across AWS, Oracle OCI, and private GPU clusters, with attention to evaluation, access controls, and recovery.",
         "I’m also Co-founder and Managing Director of TEDxAmman, the largest TEDx conference in MENA, and a TEDx licensee across multiple events in the region. I’ve been invited to TED conferences across four countries."
     ],
     "stats": [
@@ -172,6 +172,15 @@ export const skillsData = {
                     "name": "Prompt Engineering"
                 },
                 {
+                    "name": "Guardrails"
+                },
+                {
+                    "name": "Human-in-the-Loop"
+                },
+                {
+                    "name": "Embeddings"
+                },
+                {
                     "name": "Fine-tuning & RLHF"
                 },
                 {
@@ -283,7 +292,10 @@ export const skillsData = {
                     "name": "Bare-Metal GPU Setup"
                 },
                 {
-                    "name": "Air-Gapped Deployments"
+                    "name": "Private LLM Hosting"
+                },
+                {
+                    "name": "Token & Cost Optimization"
                 },
                 {
                     "name": "CUDA"
@@ -513,7 +525,7 @@ export const engineeringHighlights = [
         "title": "AI Infrastructure & Inference Orchestration",
         "icon": "server",
         "outcome": "Private GPU inference with governed workload execution",
-        "description": "Engineered vLLM and LiteLLM serving, tensor parallelism, workload scheduling, and multi-node air-gapped GPU infrastructure, with deployment expertise across AWS and Oracle Cloud Infrastructure (OCI). Added authenticated inference, progressive streaming, durable execution, cancellation, and recovery.",
+        "description": "Engineered vLLM and LiteLLM serving, tensor parallelism, workload scheduling, and multi-node private GPU infrastructure, with deployment expertise across AWS and Oracle Cloud Infrastructure (OCI). Added authenticated inference, progressive streaming, durable execution, cancellation, and recovery.",
         "technologies": [
             "vLLM",
             "LiteLLM",
@@ -573,7 +585,7 @@ export const experienceData = [
         "location": "Amman, Jordan · On-site",
         "logo": "/pictures/bankaletihadlogo.jpg",
         "workspaceImage": "/generated/Bank_al_Etihad,_Amman.jpg",
-        "description": "Engineering machine learning and enterprise AI for Bank al Etihad’s IT Internal Audit and IT departments, from nine-subagent orchestration and graph-based code analysis to explainable fraud-risk models, private GPU inference, and production FastAPI backends.",
+        "description": "Engineering machine learning and enterprise AI for Bank al Etihad’s IT Internal Audit and IT departments, from nine-subagent orchestration and graph-based code analysis to explainable fraud-risk models, private GPU inference, and production FastAPI backends. The Etihadi Intelligence Platform is used by 180+ employees.",
         "aiLabels": [
             "Agentic AI",
             "Multimodal AI",
@@ -593,7 +605,7 @@ export const experienceData = [
             },
             {
                 "title": "GPU deployment, inference & production backends",
-                "description": "Deployed Qwen via vLLM and LiteLLM across multi-node air-gapped GPU clusters, AWS, and Oracle Cloud Infrastructure (OCI), with tensor parallelism, workload scheduling, authenticated inference, Docker, and production FastAPI backends. Added streaming responses, durable queues, cancellation, and recovery to support long-running AI workloads. Built CI/CD and GitOps workflows with GitHub Actions, Kubernetes and Argo CD, with Prometheus and Grafana for monitoring."
+                "description": "Deployed Qwen via vLLM and LiteLLM across multi-node GPU clusters, AWS, and Oracle Cloud Infrastructure (OCI), with tensor parallelism, workload scheduling, authenticated inference, Docker, and production FastAPI backends. Token optimization and self-hosted serving save $400+ per hour in LLM costs. Added streaming responses, durable queues, cancellation, and recovery to support long-running AI workloads. Built CI/CD and GitOps workflows with GitHub Actions, Kubernetes and Argo CD, with Prometheus and Grafana for monitoring."
             },
             {
                 "title": "Enterprise AI & multimodal intelligence",
@@ -606,7 +618,7 @@ export const experienceData = [
             },
             {
                 "title": "Etihadi Sentinel: fraud-risk ML & deep learning",
-                "description": "Built and tested Isolation Forest, XGBoost/LightGBM, autoencoders, and GNNs for transactional anomalies and relationship analysis. Combined LayoutLM invoice/PO matching, SBERT semantic checks, SHAP/LIME explanations, and agent-led evidence gathering to surface potential fraud and collusion indicators for auditor review.",
+                "description": "Built and tested Isolation Forest, XGBoost/LightGBM, autoencoders, and GNNs for transactional anomalies and relationship analysis. Combined LayoutLM invoice/PO matching, SBERT semantic checks, SHAP/LIME explanations, and agent-led evidence gathering to surface potential fraud and collusion indicators for auditor review. Together with Etihadi Codex, it has surfaced 40+ fraud-risk cases and critical vulnerabilities.",
                 "projectLink": "#project-etihadi-sentinel"
             },
             {

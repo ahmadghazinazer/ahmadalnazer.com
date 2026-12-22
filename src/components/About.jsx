@@ -23,7 +23,7 @@ export default function About() {
                 <div id="engineering" className="method-grid">{[
                     ['01', 'Orchestrate specialized agents', 'Connect tools and APIs through structured outputs, controlled state, checkpoints, and recoverable execution, with guardrails on agent actions.'],
                     ['02', 'Evaluate models & evidence', 'Use RAGAS and LLM-as-a-Judge for retrieval evaluation, source checks for generated answers, and SHAP/LIME explanations for fraud-risk models.'],
-                    ['03', 'Deploy GPU inference', 'Serve Qwen through vLLM and LiteLLM with tensor parallelism, workload scheduling, and authenticated inference across AWS, Oracle OCI, and air-gapped GPU clusters.'],
+                    ['03', 'Deploy GPU inference', 'Serve Qwen through vLLM and LiteLLM with tensor parallelism, workload scheduling, and authenticated inference across AWS, Oracle OCI, and private GPU clusters.'],
                 ].map(([number, title, description]) => <div key={number}><span>{number} /</span><h3>{title}</h3><p>{description}</p></div>)}</div>
             </div>
         </section>
