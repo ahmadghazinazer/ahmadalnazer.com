@@ -1,0 +1,52 @@
+.booking-open { grid-template-columns:minmax(0, .75fr) minmax(570px, 1.25fr); gap:clamp(34px,5vw,78px); }
+.booking-open .contact-copy h2 { font-size:clamp(40px,4vw,58px); }
+.contact-form.booking { min-width:0; padding:clamp(20px,2.45vw,34px); border-radius:12px; box-shadow:0 12px 38px #41200809; }
+.booking:focus { outline:none; }
+.booking fieldset,.booking input { min-width:0; max-width:100%; }
+.booking .meeting-meta,.meeting-meta span,.booking-links,.month-bar,.calendar-key,.calendar-key span {
+    display:flex; align-items:center; gap:8px;
+}
+.booking .meeting-meta { margin:12px 0 22px; gap:8px 20px; flex-wrap:wrap; font-size:13px; color:var(--muted); }
+.meeting-meta svg { color:var(--accent); }
+.booking-picker { display:grid; grid-template-columns:1.9fr 1fr; gap:24px; padding:20px 0; border-top:1px solid var(--line); }
+.booking [role=status]:not(:empty),.booking>p { margin-bottom:14px; }
+.month-bar { margin-bottom:14px; gap:4px; }
+.booking .month-bar h4 { margin-right:auto; font:24px var(--display); letter-spacing:-.035em; }
+.month-bar button,.month-days button,.booking .times button { display:flex; align-items:center; justify-content:center; transition:background .15s,color .15s; }
+.month-bar button { width:36px; height:36px; border-radius:50%; border:1px solid var(--line); }
+.month-bar button:disabled { opacity:.35; cursor:default; }
+.month-days { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); justify-items:center; row-gap:4px; }
+.month-days span { font-size:12px; font-weight:500; color:var(--muted); padding-bottom:6px; }
+.month-days button { width:min(96%,44px); aspect-ratio:1; border-radius:50%; font-weight:600; font-size:14px; font-variant-numeric:tabular-nums; background:var(--accent-soft); color:var(--accent); }
+.month-days button:disabled:not([aria-pressed=true]) { color:var(--muted); opacity:.58; cursor:default; background:none; font-weight:400; }
+.month-days button[aria-current=date] { text-decoration:underline; text-underline-offset:4px; }
+.calendar-key { gap:18px; margin:16px 0 2px; color:var(--muted); font-size:12px; }
+.calendar-key span:before { content:''; width:12px; height:12px; border-radius:50%; background:var(--accent-soft); border:1px solid var(--line); }
+.calendar-key span:last-child:before { background:var(--accent); border-color:var(--accent); }
+.booking-times { padding-left:24px; border-left:1px solid var(--line); }
+.booking-times h5 { font:500 14px/1.4 Inter,sans-serif; padding:9px 0 18px; }
+.booking .times { display:grid; gap:10px; }
+.booking .times button { color:var(--accent); font-size:14px; font-weight:500; min-height:46px; border:1px solid var(--line); border-radius:6px; gap:6px; }
+.booking :is(.times, .month-days, .month-bar) button:enabled:hover { background:var(--accent-soft); box-shadow:inset 0 0 0 1px var(--accent); }
+.booking .booking-picker button[aria-pressed=true],.booking .booking-picker button[aria-pressed=true]:hover { color:var(--surface); background:var(--accent); border-color:var(--accent); }
+.booking .meeting-details { border-top:1px solid var(--line); padding:18px 0; }
+.booking .meeting-details p { color:var(--ink); font-size:14px; }
+.booking .meeting-details p + button { margin-top:16px; }
+.booking-links { justify-content:space-between; border-top:1px solid var(--line); padding-top:10px; flex-wrap:wrap; }
+.booking-links a.text-link { color:var(--muted); font-weight:400; }
+@media(max-width:960px) {
+    .contact-grid.booking-open { grid-template-columns:minmax(0,1fr); }
+    .booking-open .contact-copy { max-width:600px; }
+}
+@media(max-width:620px) {
+    .contact-form.booking { padding:18px 14px; }
+    .booking .booking-picker { grid-template-columns:minmax(0,1fr); gap:16px; padding:14px 0 18px; }
+    .booking-times { border:0; border-top:1px solid var(--line); padding:0; }
+    .booking-times h5 { padding:14px 0 12px; }
+    .booking .times { grid-template-columns:1fr 1fr; gap:8px; }
+    .booking .form-row { grid-template-columns:1fr; gap:0; }
+    .booking .form-field + .form-field { margin-top:0; }
+    .booking-links .text-link { font-size:12px; }
+    .booking h3 { font-size:26px; }
+    .booking .meeting-meta { font-size:12px; margin:9px 0 14px; }
+}
