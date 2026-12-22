@@ -33,7 +33,7 @@ export const personalInfo = {
     "focusSummary": "I build AI systems with large language models, multi-agent orchestration, and deep learning, connecting data pipelines and model evaluation with production software and GPU inference.",
     "summary": "Senior Machine Learning Engineer specializing in large language models, agentic AI, and deep learning. Experience spans RAG evaluation, multimodal AI, data pipelines, and production GPU inference. Co-founder and Managing Director of TEDxAmman, the largest TEDx conference in MENA. Invited to TED conferences across four countries.",
     "phone": "+962 7 9693 9305",
-    "cvUrl": "/Ahmad_Al-Nazer_CV.pdf?v=bcef10e98c9c",
+    "cvUrl": "/Ahmad_Al-Nazer_CV.pdf?v=18cb619a5fdb",
     "cvFilename": "Ahmad_Al-Nazer_CV.pdf",
     "languages": [
         {
@@ -154,7 +154,7 @@ export const skillsData = {
                     "name": "Voice AI (Speech Recognition & Synthesis)"
                 },
                 {
-                    "name": "Image & Video Generation"
+                    "name": "Image & Video Generation (FLUX, Wan)"
                 },
                 {
                     "name": "Hugging Face Transformers"
@@ -632,7 +632,7 @@ export const experienceData = [
             },
             {
                 "title": "Etihadi Atlas: the bank’s private generative AI",
-                "description": "Built Etihadi Atlas, Bank al Etihad’s internal generative AI, now open to every employee. Fine-tuned Qwen3.8-27B with LoRA on bank policies, procedures, and CBJ regulations, and connected secure agents to GitHub, Jira, email, and internal systems. A privacy agent screens web research so nothing confidential leaves the bank. Atlas analyzes single documents up to 50,000 pages and Excel workbooks into analysis, plans, and recommendations, and generates images and video with open-source models.",
+                "description": "Built Etihadi Atlas, Bank al Etihad’s internal generative AI, now open to every employee. Fine-tuned Qwen3.8-27B with LoRA on bank policies, procedures, and CBJ regulations, and connected secure agents to GitHub, Jira, email, and internal systems. A privacy agent screens web research so nothing confidential leaves the bank. Atlas analyzes single documents up to 50,000 pages and Excel workbooks into analysis, plans, and recommendations, and generates images and video with the open-source FLUX and Wan models.",
                 "projectLink": "#project-etihadi-atlas"
             },
             {
@@ -778,7 +778,7 @@ export const projectsData = [
     {
         "title": "Etihadi Atlas",
         "subtitle": "Bank al Etihad’s private generative AI, open to the whole bank",
-        "description": "An internal generative AI system I built for Bank al Etihad, now open to every employee. Atlas runs Qwen3.8-27B, fine-tuned with LoRA on bank policies, procedures, Central Bank of Jordan (CBJ) regulations, and internal knowledge, and served privately with vLLM on the bank’s own AWS environment. Secure agents search GitHub, Jira, email, and internal systems; a privacy agent screens every web question before anything leaves the bank; and Atlas analyzes single documents up to 50,000 pages and Excel workbooks, and generates images and video with open-source models.",
+        "description": "An internal generative AI system I built for Bank al Etihad, now open to every employee. Atlas runs Qwen3.8-27B, fine-tuned with LoRA on bank policies, procedures, Central Bank of Jordan (CBJ) regulations, and internal knowledge, and served privately with vLLM on the bank’s own AWS environment. Secure agents search GitHub, Jira, email, and internal systems; a privacy agent screens every web question before anything leaves the bank; and Atlas analyzes single documents up to 50,000 pages and Excel workbooks, and generates images and video with the open-source FLUX and Wan models.",
         "technologies": [
             "Qwen3.8-27B",
             "LoRA Fine-Tuning",
@@ -793,7 +793,8 @@ export const projectsData = [
             "PostgreSQL",
             "Tesseract OCR",
             "Docling",
-            "Open-Source Image & Video Models",
+            "FLUX (image generation)",
+            "Wan (video generation)",
             "Next.js",
             "React",
             "TypeScript",
@@ -806,7 +807,7 @@ export const projectsData = [
             "Privacy-first web research: an agent checks each question before it reaches the internet so nothing confidential leaks, the research runs from the employee’s own device, and Atlas turns the results into a cited answer.",
             "Analyzes a single uploaded document up to 50,000 pages, with native extraction, English/Arabic OCR, checkpoints, and resumable processing.",
             "Reads Excel workbooks and returns analysis, feedback, plans, and recommendations, backed by deterministic, cell-addressed calculations.",
-            "Generates images and short videos with open-source models inside the same private workspace.",
+            "Generates images with FLUX and short videos with Wan, both open-source models, inside the same private workspace.",
             "Collected evidence is encrypted at rest and visible only to its owner; durable queues, cancellation, and recovery keep long-running jobs reliable."
         ],
         "flow": [
@@ -849,7 +850,7 @@ export const projectsData = [
                 "height": 1345
             }
         ],
-        "detail": "Atlas combines a LoRA fine-tuned open-source model, policy-grounded retrieval, connected agents, privacy-screened web research, deterministic document and spreadsheet processing, and open-source image and video generation, all on infrastructure the bank controls. Offline Docling adds document-layout and table extraction; its deployed sandbox integration still needs work. Public web content is treated as untrusted input throughout.",
+        "detail": "Atlas combines a LoRA fine-tuned open-source model, policy-grounded retrieval, connected agents, privacy-screened web research, deterministic document and spreadsheet processing, and open-source image and video generation with FLUX and Wan, all on infrastructure the bank controls. Offline Docling adds document-layout and table extraction; its deployed sandbox integration still needs work. Public web content is treated as untrusted input throughout.",
         "tradeoff": "Fine-tuning and page capacity do not guarantee a correct answer. OCR quality, source coverage, context selection, and citation validation all affect results, so answers stay tied to their evidence for employees to check. Individual response timings are not a general benchmark.",
         "platform": "Etihadi Intelligence Platform",
         "employer": "Bank al Etihad",
@@ -858,7 +859,7 @@ export const projectsData = [
         "signal": "Open bank-wide · documents up to 50,000 pages",
         "story": {
             "purpose": "Give every Bank al Etihad employee one private, secure generative AI that knows the bank’s policies, procedures, and systems.",
-            "contribution": "I built Atlas end to end: LoRA fine-tuning of Qwen3.8-27B, policy-grounded retrieval, secure agents for GitHub, Jira, email, and internal systems, privacy-screened web research, large-document and Excel analysis, open-source image and video generation, and private inference on AWS."
+            "contribution": "I built Atlas end to end: LoRA fine-tuning of Qwen3.8-27B, policy-grounded retrieval, secure agents for GitHub, Jira, email, and internal systems, privacy-screened web research, large-document and Excel analysis, image and video generation with FLUX and Wan, and private inference on AWS."
         },
         "architecture": [
             {
@@ -875,7 +876,7 @@ export const projectsData = [
             },
             {
                 "title": "Large documents, Excel, and media",
-                "description": "Native text, English/Arabic OCR, and table extraction support single documents up to 50,000 pages. Deterministic calculations back Excel analysis, and open-source models generate images and video. Owner-scoped encrypted evidence and durable queues keep long jobs reliable."
+                "description": "Native text, English/Arabic OCR, and table extraction support single documents up to 50,000 pages. Deterministic calculations back Excel analysis, and the open-source FLUX and Wan models generate images and video. Owner-scoped encrypted evidence and durable queues keep long jobs reliable."
             }
         ]
     },
