@@ -7,7 +7,7 @@ import { createAskHandler } from '../../netlify/functions/ask.mjs';
 test('site context covers public sections, without media paths', () => {
     const ctx = buildSiteContext(kb);
     for (const a of ['#about', '#skills', '#experience', '#projects', '#awards', '#contact']) assert.ok(ctx.includes(`anchor="${a}"`), a);
-    assert.ok(ctx.includes(projectAnchor('Etihadi Assist')));
+    assert.ok(ctx.includes(projectAnchor('Etihadi Atlas')));
     assert.ok(!ctx.includes('/pictures/'));
     assert.equal(buildSiteContext(kb), ctx, 'stable output keeps the prompt cache valid');
 });
@@ -23,9 +23,9 @@ test('payload validation', () => {
 
 test('answers keep only site anchors and published profiles', () => {
     const links = allowedLinks(kb);
-    const { answer, sources } = sanitizeAnswer('See [Assist](#project-etihadi-assist), [bad](https://evil.example) and [LinkedIn](https://www.linkedin.com/in/ahmadghazinazer/).', links);
-    assert.equal(answer, 'See [Assist](#project-etihadi-assist), bad and [LinkedIn](https://www.linkedin.com/in/ahmadghazinazer/).');
-    assert.deepEqual(sources, ['#project-etihadi-assist']);
+    const { answer, sources } = sanitizeAnswer('See [Atlas](#project-etihadi-atlas), [bad](https://evil.example) and [LinkedIn](https://www.linkedin.com/in/ahmadghazinazer/).', links);
+    assert.equal(answer, 'See [Atlas](#project-etihadi-atlas), bad and [LinkedIn](https://www.linkedin.com/in/ahmadghazinazer/).');
+    assert.deepEqual(sources, ['#project-etihadi-atlas']);
     assert.ok(isArabic('ما هي خبرة أحمد؟'));
 });
 

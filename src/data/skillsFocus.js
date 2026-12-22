@@ -14,7 +14,7 @@ export const skillFocusGroups = [
         icon: 'data',
         description: 'Document processing, validated data pipelines, database design, and production APIs for enterprise AI.',
         skills: ['FastAPI', 'Vector Databases', 'PostgreSQL', 'Schema Design', 'Unstructured Pipelines', 'OCR', 'Time-Series Modeling', 'Web Scraping', 'REST APIs', 'NoSQL'],
-        link: '#project-etihadi-assist',
+        link: '#project-etihadi-atlas',
         linkLabel: 'Explore banking knowledge & document workflows',
     },
     {

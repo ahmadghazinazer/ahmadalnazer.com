@@ -29,13 +29,13 @@ export default function Projects() {
     const platform = projectsData.filter(p=>p.platform), other = projectsData.filter(p=>!p.platform);
     return <section id="projects" className="site-section projects-section"><div className="site-container">
         <div className="section-header-row"><div><p className="eyebrow">Recent Projects / 01</p><h2 className="section-heading">Recent Projects</h2></div><p className="section-intro">Enterprise assistants, specialized agents, neural code-security analysis, fraud-risk models, and the technology behind TEDxAmman.</p></div>
-        <div className="platform-intro"><div><span className="eyebrow">Bank al Etihad</span><h3>The Etihadi Intelligence Platform</h3><p>Four connected applications spanning banking knowledge, nine-subagent orchestration, graph-based code security, and explainable fraud-risk analytics. Built around private inference and traceable evidence.</p></div><a href="#experience" className="text-link">My work at the bank <ArrowUpRight size={17} aria-hidden="true" /></a></div>
+        <div className="platform-intro"><div><span className="eyebrow">Bank al Etihad</span><h3>The Etihadi Intelligence Platform</h3><p>Four connected applications spanning Etihadi Atlas (the bank’s private generative AI), nine-subagent orchestration, graph-based code security, and explainable fraud-risk analytics. Built around private inference and traceable evidence.</p></div><a href="#experience" className="text-link">My work at the bank <ArrowUpRight size={17} aria-hidden="true" /></a></div>
         <div className="project-grid">{platform.map((p,i)=><ProjectCard key={p.title} project={p} index={i} />)}</div>
         <article id="project-voice-ai" className="voice-project">
             <div>
                 <span className="eyebrow">Bank al Etihad · In development</span>
-                <h3>Bilingual voice agents & interactive AI avatars</h3>
-                <p>I’m building agents and digital characters that listen and respond in Arabic and English. Speech recognition turns a spoken question into text, an LLM reasons through the response, and speech synthesis gives the character a voice in real time.</p>
+                <h3>Bilingual voice agents & animated AI avatars</h3>
+                <p>I’m building voice agents and animated avatars that listen, reason, and answer aloud in Arabic and English, and appear on video. Speech recognition turns a spoken question into text, an LLM reasons through the response, and speech synthesis gives each character its voice in real time.</p>
             </div>
         </article>
         <div className="project-group-title"><h3>Beyond the enterprise</h3><p>Document intelligence and technology for real-world events.</p></div>

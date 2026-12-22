@@ -33,7 +33,7 @@ export const personalInfo = {
     "focusSummary": "I build AI systems with large language models, multi-agent orchestration, and deep learning, connecting data pipelines and model evaluation with production software and GPU inference.",
     "summary": "Senior Machine Learning Engineer specializing in large language models, agentic AI, and deep learning. Experience spans RAG evaluation, multimodal AI, data pipelines, and production GPU inference. Co-founder and Managing Director of TEDxAmman, the largest TEDx conference in MENA. Invited to TED conferences across four countries.",
     "phone": "+962 7 9693 9305",
-    "cvUrl": "/Ahmad_Al-Nazer_CV.pdf?v=009b13fc71f1",
+    "cvUrl": "/Ahmad_Al-Nazer_CV.pdf?v=bcef10e98c9c",
     "cvFilename": "Ahmad_Al-Nazer_CV.pdf",
     "languages": [
         {
@@ -151,6 +151,12 @@ export const skillsData = {
                     "name": "LoRA / QLoRA"
                 },
                 {
+                    "name": "Voice AI (Speech Recognition & Synthesis)"
+                },
+                {
+                    "name": "Image & Video Generation"
+                },
+                {
                     "name": "Hugging Face Transformers"
                 },
                 {
@@ -266,6 +272,9 @@ export const skillsData = {
             "skills": [
                 {
                     "name": "vLLM"
+                },
+                {
+                    "name": "NVIDIA Blackwell GPUs (AWS G7e)"
                 },
                 {
                     "name": "LiteLLM"
@@ -585,7 +594,7 @@ export const experienceData = [
         "location": "Amman, Jordan · On-site",
         "logo": "/pictures/bankaletihadlogo.jpg",
         "workspaceImage": "/generated/Bank_al_Etihad,_Amman.jpg",
-        "description": "Engineering machine learning and enterprise AI for Bank al Etihad’s IT Internal Audit and IT departments, from nine-subagent orchestration and graph-based code analysis to explainable fraud-risk models, private GPU inference, and production FastAPI backends. The Etihadi Intelligence Platform is used by 180+ employees.",
+        "description": "Engineering machine learning and enterprise AI for Bank al Etihad’s IT Internal Audit and IT departments, from nine-subagent orchestration and graph-based code analysis to explainable fraud-risk models, private GPU inference, and production FastAPI backends. The Etihadi Intelligence Platform is used by 180+ employees, and Etihadi Atlas, the bank’s private generative AI, is now open to every employee.",
         "aiLabels": [
             "Agentic AI",
             "Multimodal AI",
@@ -593,8 +602,8 @@ export const experienceData = [
         ],
         "deliveryHighlights": [
             {
-                "title": "Bilingual voice agents & interactive AI avatars",
-                "description": "Developing digital characters that combine speech recognition, LLM reasoning and speech synthesis for real-time conversations in Arabic and English.",
+                "title": "Bilingual voice agents & animated AI avatars",
+                "description": "Building voice agents and animated avatars that listen, reason, and answer aloud in Arabic and English, appearing on video, by combining speech recognition, LLM reasoning, and speech synthesis in real time.",
                 "projectLink": "#project-voice-ai"
             },
             {
@@ -605,11 +614,11 @@ export const experienceData = [
             },
             {
                 "title": "GPU deployment, inference & production backends",
-                "description": "Deployed Qwen via vLLM and LiteLLM across multi-node GPU clusters, AWS, and Oracle Cloud Infrastructure (OCI), with tensor parallelism, workload scheduling, authenticated inference, Docker, and production FastAPI backends. Token optimization and self-hosted serving save $400+ per hour in LLM costs. Added streaming responses, durable queues, cancellation, and recovery to support long-running AI workloads. Built CI/CD and GitOps workflows with GitHub Actions, Kubernetes and Argo CD, with Prometheus and Grafana for monitoring."
+                "description": "Deployed Qwen via vLLM and LiteLLM across multi-node GPU clusters, AWS, and Oracle Cloud Infrastructure (OCI), with tensor parallelism, workload scheduling, authenticated inference, Docker, and production FastAPI backends. Token optimization and self-hosted serving save $400+ per hour in LLM costs. Scaling Etihadi Atlas to 3× AWS g7e.4xlarge instances (NVIDIA RTX PRO 6000 Blackwell, 96 GB each). Added streaming responses, durable queues, cancellation, and recovery to support long-running AI workloads. Built CI/CD and GitOps workflows with GitHub Actions, Kubernetes and Argo CD, with Prometheus and Grafana for monitoring."
             },
             {
                 "title": "Enterprise AI & multimodal intelligence",
-                "description": "Led delivery of the Al Etihad Group AI search platform across thousands of profiles, adopted by multiple organizations. Engineered natural-language, PDF, image, and name-based queries with query augmentation, multi-query execution, output guardrails, FastAPI, relational schemas, and vector databases."
+                "description": "Led delivery of Bank al Etihad’s AI search platform across thousands of profiles. Engineered natural-language, PDF, image, and name-based queries with query augmentation, multi-query execution, output guardrails, FastAPI, relational schemas, and vector databases."
             },
             {
                 "title": "Etihadi Codex: graph-based AI code security",
@@ -622,9 +631,9 @@ export const experienceData = [
                 "projectLink": "#project-etihadi-sentinel"
             },
             {
-                "title": "Etihadi Assist: end-to-end private enterprise AI",
-                "description": "Built an English/Arabic AI platform grounded in bank policies, procedures, and Central Bank of Jordan regulations, supporting analysis of up to 50,000 pages in a single uploaded document. Connected agents to bank services, search, scraping, and document generation, with browser-collected public research, citations, and encrypted owner-scoped evidence.",
-                "projectLink": "#project-etihadi-assist"
+                "title": "Etihadi Atlas: the bank’s private generative AI",
+                "description": "Built Etihadi Atlas, Bank al Etihad’s internal generative AI, now open to every employee. Fine-tuned Qwen3.8-27B with LoRA on bank policies, procedures, and CBJ regulations, and connected secure agents to GitHub, Jira, email, and internal systems. A privacy agent screens web research so nothing confidential leaves the bank. Atlas analyzes single documents up to 50,000 pages and Excel workbooks into analysis, plans, and recommendations, and generates images and video with open-source models.",
+                "projectLink": "#project-etihadi-atlas"
             },
             {
                 "title": "Multi-source data engineering",
@@ -767,47 +776,51 @@ export const experienceData = [
 
 export const projectsData = [
     {
-        "title": "Etihadi Assist",
-        "subtitle": "End-to-end private AI for banking knowledge and workflows",
-        "description": "A private English/Arabic AI platform grounded in bank policies, procedures, and Central Bank of Jordan (CBJ) regulations. Service-connected agents support bank-service search, web scraping, document generation, and single-document analysis up to 50,000 pages, with cited, encrypted, owner-scoped evidence.",
+        "title": "Etihadi Atlas",
+        "subtitle": "Bank al Etihad’s private generative AI, open to the whole bank",
+        "description": "An internal generative AI system I built for Bank al Etihad, now open to every employee. Atlas runs Qwen3.8-27B, fine-tuned with LoRA on bank policies, procedures, Central Bank of Jordan (CBJ) regulations, and internal knowledge, and served privately with vLLM on the bank’s own AWS environment. Secure agents search GitHub, Jira, email, and internal systems; a privacy agent screens every web question before anything leaves the bank; and Atlas analyzes single documents up to 50,000 pages and Excel workbooks, and generates images and video with open-source models.",
         "technologies": [
-            "Qwen",
+            "Qwen3.8-27B",
+            "LoRA Fine-Tuning",
             "vLLM",
+            "AWS EC2 G7e",
+            "NVIDIA Blackwell GPUs",
             "RAG Pipelines",
             "Multi-Agent Workflows",
+            "Secure Connectors",
             "FastAPI",
             "pgvector",
             "PostgreSQL",
             "Tesseract OCR",
-            "Poppler",
             "Docling",
+            "Open-Source Image & Video Models",
             "Next.js",
             "React",
             "TypeScript",
             "Zod"
         ],
         "highlights": [
-            "Retrieval grounded in bank policies, procedures, and Central Bank of Jordan regulations, with source citations and structured evidence checks.",
-            "An end-to-end document pipeline supporting a single uploaded document up to 50,000 pages, with native extraction, English/Arabic OCR, rendering, checkpoints, and resumable processing.",
-            "Agents connect to bank services for search and evidence gathering, with structured outputs and policy-controlled tool use.",
-            "Document generation, requirement comparisons, and deterministic spreadsheet reconciliation backed by page- and cell-addressed evidence.",
-            "Browser-collected research from supported official public sources, while private inference servers handle banking context and reasoning.",
-            "Public research requests exclude private prompts, uploaded files, and conversation history. Collected evidence is encrypted at rest and restricted to its owner.",
-            "Version-aware bilingual retrieval, multimodal source verification, and guarded handling of untrusted publisher content.",
-            "Durable queues, cancellation, recovery, progressive answers, and clear processing stages for long-running analysis."
+            "Qwen3.8-27B fine-tuned with LoRA on Bank al Etihad policies, procedures, CBJ regulations, and internal knowledge, so answers reflect how the bank actually works.",
+            "Open to the whole organization and served privately with vLLM on the bank’s own AWS environment, scaling to 3× g7e.4xlarge instances (NVIDIA RTX PRO 6000 Blackwell, 96 GB each) for secure, cost-efficient inference.",
+            "Secure agents search GitHub, Jira, email, and internal systems through protected connectors, with structured outputs and policy-controlled tool use.",
+            "Privacy-first web research: an agent checks each question before it reaches the internet so nothing confidential leaks, the research runs from the employee’s own device, and Atlas turns the results into a cited answer.",
+            "Analyzes a single uploaded document up to 50,000 pages, with native extraction, English/Arabic OCR, checkpoints, and resumable processing.",
+            "Reads Excel workbooks and returns analysis, feedback, plans, and recommendations, backed by deterministic, cell-addressed calculations.",
+            "Generates images and short videos with open-source models inside the same private workspace.",
+            "Collected evidence is encrypted at rest and visible only to its owner; durable queues, cancellation, and recovery keep long-running jobs reliable."
         ],
         "flow": [
-            "Policies, files & connected services",
-            "Private agents, retrieval & verification",
-            "Cited answers & generated documents"
+            "Bank knowledge, files & internal systems",
+            "Fine-tuned Qwen, secure agents & privacy checks",
+            "Cited answers, analysis, documents & media"
         ],
         "kind": "assist",
         "screenshots": [
             {
                 "src": "/projects/etihadi/03-etihadi-assist-source-evidence.png",
                 "label": "Answers with source evidence",
-                "caption": "The Atlas workspace in Etihadi Assist connects an answer to its saved public source, supporting quotations, and extracted evidence.",
-                "alt": "Etihadi Assist Atlas workspace showing a cited answer and an open source-evidence panel",
+                "caption": "The Etihadi Atlas workspace connects an answer to its saved public source, supporting quotations, and extracted evidence.",
+                "alt": "Etihadi Atlas workspace showing a cited answer and an open source-evidence panel",
                 "width": 2559,
                 "height": 1345
             },
@@ -815,7 +828,7 @@ export const projectsData = [
                 "src": "/projects/etihadi/04-etihadi-assist-python-assistance.png",
                 "label": "Private coding assistance",
                 "caption": "A Python assistance workflow for a loan-amortization analysis, with formatted code, prerequisites, and conversation history.",
-                "alt": "Etihadi Assist generating a Python loan-amortization script in its private chat workspace",
+                "alt": "Etihadi Atlas generating a Python loan-amortization script in its private chat workspace",
                 "width": 5118,
                 "height": 2690
             },
@@ -823,7 +836,7 @@ export const projectsData = [
                 "src": "/projects/etihadi/05-etihadi-assist-code-detail.png",
                 "label": "Readable code responses",
                 "caption": "A closer look at the generated Python response, including function documentation, inputs, and calculation steps.",
-                "alt": "Etihadi Assist showing a syntax-highlighted Python response with documented parameters",
+                "alt": "Etihadi Atlas showing a syntax-highlighted Python response with documented parameters",
                 "width": 5118,
                 "height": 2690
             },
@@ -831,38 +844,38 @@ export const projectsData = [
                 "src": "/projects/etihadi/06-etihadi-assist-private-media.png",
                 "label": "Private media workspace",
                 "caption": "Image and short-video creation controls, creative direction, and visible generation status within the Atlas workspace.",
-                "alt": "Etihadi Assist private media interface with image and short-video options and generation status cards",
+                "alt": "Etihadi Atlas private media interface with image and short-video options and generation status cards",
                 "width": 2559,
                 "height": 1345
             }
         ],
-        "detail": "The platform combines policy-grounded retrieval, private model inference, connected tools, deterministic document and spreadsheet processing, and source verification. Offline Docling adds document-layout and table extraction; its deployed sandbox integration still needs work. Public publisher content remains untrusted input throughout the evidence pipeline.",
-        "tradeoff": "Page capacity does not guarantee complete extraction or correct interpretation. OCR quality, source coverage, context selection, and citation validation affect results. Docling sandbox readiness remains an integration issue, and individual response timings are not a general benchmark.",
+        "detail": "Atlas combines a LoRA fine-tuned open-source model, policy-grounded retrieval, connected agents, privacy-screened web research, deterministic document and spreadsheet processing, and open-source image and video generation, all on infrastructure the bank controls. Offline Docling adds document-layout and table extraction; its deployed sandbox integration still needs work. Public web content is treated as untrusted input throughout.",
+        "tradeoff": "Fine-tuning and page capacity do not guarantee a correct answer. OCR quality, source coverage, context selection, and citation validation all affect results, so answers stay tied to their evidence for employees to check. Individual response timings are not a general benchmark.",
         "platform": "Etihadi Intelligence Platform",
         "employer": "Bank al Etihad",
         "link": null,
         "github": null,
-        "signal": "Up to 50,000 pages in a single uploaded document",
+        "signal": "Open bank-wide · documents up to 50,000 pages",
         "story": {
-            "purpose": "Turn banking knowledge, documents, and connected services into one private AI workspace.",
-            "contribution": "I engineered policy-grounded retrieval, service-connected agents, large-document processing, document generation, and browser-collected public research with private inference and durable execution."
+            "purpose": "Give every Bank al Etihad employee one private, secure generative AI that knows the bank’s policies, procedures, and systems.",
+            "contribution": "I built Atlas end to end: LoRA fine-tuning of Qwen3.8-27B, policy-grounded retrieval, secure agents for GitHub, Jira, email, and internal systems, privacy-screened web research, large-document and Excel analysis, open-source image and video generation, and private inference on AWS."
         },
         "architecture": [
             {
-                "title": "Banking knowledge and retrieval",
-                "description": "Bank policies, procedures, and CBJ regulations provide the retrieval context. Source versioning, structured outputs, and citation validation connect answers to supporting evidence."
+                "title": "Fine-tuned open-source model",
+                "description": "Qwen3.8-27B, fine-tuned with LoRA on bank policies, procedures, CBJ regulations, and internal knowledge, and served with vLLM on the bank’s AWS environment, scaling to 3× g7e.4xlarge (NVIDIA RTX PRO 6000 Blackwell). Structured outputs and citation validation tie answers to evidence."
             },
             {
-                "title": "Large-document execution",
-                "description": "Native text, English/Arabic OCR, rendered pages, and table extraction feed the private analysis pipeline. Persisted progress and resumable work support single-document analysis up to 50,000 pages."
+                "title": "Secure agents and connectors",
+                "description": "Agents search GitHub, Jira, email, and internal systems through protected connectors, then prepare documents, analysis, plans, and recommendations."
             },
             {
-                "title": "Connected agents and document generation",
-                "description": "Service-connected agents gather bank-service evidence, search supported sources, and prepare document outputs. Deterministic spreadsheet calculations support reconciliation and data-quality checks."
+                "title": "Privacy-screened web research",
+                "description": "A privacy agent checks each web question first so nothing confidential leaves the bank. The research runs from the employee’s own device, and the private model turns the results into a cited answer."
             },
             {
-                "title": "Private evidence and durable jobs",
-                "description": "The employee browser collects supported public research; private servers retain the banking context. Owner-scoped encrypted evidence, saved citations, durable queues, cancellation, and recovery preserve continuity across long-running jobs."
+                "title": "Large documents, Excel, and media",
+                "description": "Native text, English/Arabic OCR, and table extraction support single documents up to 50,000 pages. Deterministic calculations back Excel analysis, and open-source models generate images and video. Owner-scoped encrypted evidence and durable queues keep long jobs reliable."
             }
         ]
     },
